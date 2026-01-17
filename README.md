@@ -55,5 +55,5 @@ This repo contains all of my C# practice and learning notes, starting from **ver
 
 ## 📧 Contact
 - **Email:** [intekhab.dev@gmail.com](mailto:intekhab.dev@gmail.com)  
-- **LinkedIn:** [LinkedIn](https://www.linkedin.com/posts/syed-intekhab-3a5713330_typingspeed-productivity-coding-activity-7296189391452987393-NyjY?utm_source=share&utm_medium=member_android&rcm=ACoAAFNmO20Ba9R-eQmF3ZJ9sf8tjBMMXqTWD7Y)
-- **Portfolio:** [Portfolio](https://syed-intekhab.github.io/Projects/)  
+- **LinkedIn:** (https://www.linkedin.com/posts/syed-intekhab-3a5713330_typingspeed-productivity-coding-activity-7296189391452987393-NyjY?utm_source=share&utm_medium=member_android&rcm=ACoAAFNmO20Ba9R-eQmF3ZJ9sf8tjBMMXqTWD7Y)
+- **Portfolio:** (https://syed-intekhab.github.io/Projects/)  
